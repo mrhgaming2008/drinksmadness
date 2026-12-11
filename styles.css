@@ -312,3 +312,8 @@ html{scroll-padding-top:90px}
 .ps-cap.in{opacity:1;transform:none}
 #psStream{transition:opacity .3s}
 @media (prefers-reduced-motion:reduce){.pour{height:auto}.pour-sticky{position:static;height:auto;padding:80px 0}.ps-fill{transform:none}.ps-cap{opacity:1;transform:none}}
+
+/* LEGAL TABLES */
+.legal-content table{width:100%;border-collapse:collapse;margin:12px 0 20px}
+.legal-content th,.legal-content td{border:1px solid rgba(63,101,89,.3);padding:10px;text-align:left;font-size:15px;vertical-align:top;color:#33493f}
+.legal-content th{background:#f3efe0}
