@@ -83,6 +83,8 @@
                 <div class="menu-card quote-card">
                     <h2>Plan your event</h2>
                     <p>Please book at least one month in advance. Add a few details and we will open a message ready to send. Nothing is sent until you press send.</p>
+                    <p style="font-size:14px;color:#566d63">We use the details you enter only to reply to your enquiry. See our <a href="/privacy/" style="text-decoration:underline">Privacy Policy</a>.</p>
+                    <p><a class="button button-ghost" id="openDates" data-track="see_open_dates" href="#" target="_blank" rel="noopener noreferrer" hidden>See open dates</a></p>
                     <div class="qgrid">
                         <label for="qDate">Event date<input type="date" id="qDate" aria-describedby="qDateErr"><span class="field-error" id="qDateErr" aria-live="polite"></span></label>
                         <label for="qLoc">Location<input type="text" id="qLoc" placeholder="Area or venue" autocomplete="off" aria-describedby="qLocErr"><span class="field-error" id="qLocErr" aria-live="polite"></span></label>
@@ -106,7 +108,9 @@
 <footer class="footer">
     <div class="container footer-inner">
         <div class="footer-logo logo">DRINKS MADNESS</div>
-        <p>© 2026 Drinks Madness. All rights reserved. Operating in East London, UK.</p>
+        <p>Drinks Madness is a trading name of Hakem Matubbor, sole trader. East London, UK. Email: info@drinksmadness.com. WhatsApp: +44 7442 453031.</p>
+        <p id="dmAddressLine" hidden>Address for legal documents: <span id="dmAddress"></span></p>
+        <p>© 2026 Drinks Madness</p>
         <div class="footer-links">
             <a href="/menu/">Menu</a>
             <a href="/gallery/">Gallery</a>
@@ -115,7 +119,11 @@
             <a href="/weddings/">Weddings</a>
             <a href="/corporate-events/">Corporate Events</a>
             <a href="/brand-activations/">Brand Activations</a>
-            <a href="/privacy/">Privacy Policy &amp; Legal</a>
+            <a href="/privacy/">Privacy Policy</a>
+            <a href="/cookies/">Cookie Policy</a>
+            <a href="/terms/">Terms</a>
+            <a href="/refunds/">Cancellations &amp; Refunds</a>
+            <a href="/allergens/">Allergens</a>
             <a id="reviewLink" href="#" hidden target="_blank" rel="noopener noreferrer">Leave a review</a>
             <a href="#" onclick="openCookieBanner(); return false;">Cookie Settings</a>
             <a href="mailto:info@drinksmadness.com" target="_blank" rel="noopener noreferrer">Contact Us</a>
@@ -132,6 +140,7 @@
 </div>
 
 <script src="/booked-dates.js"></script>
+<script src="/business.js"></script>
 <script src="/reviews.js"></script>
 <script src="/app.js" defer></script>
 </body>
