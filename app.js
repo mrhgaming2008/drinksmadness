@@ -220,10 +220,8 @@ function setupReveal(root) {
 (function introSequence() {
     const intro = document.getElementById('intro');
     const start = () => { revealReady = true; setupReveal(document.querySelector('.page-section.active')); };
-    let seen = false;
-    try { seen = sessionStorage.getItem('dm-intro') === '1'; } catch (e) {}
-    if (!intro || reduceMo.matches || seen) { if (intro) intro.remove(); start(); return; }
-    try { sessionStorage.setItem('dm-intro', '1'); } catch (e) {}
+    const isHome = location.pathname === '/' || location.pathname === '/index.html';
+    if (!intro || reduceMo.matches || !isHome) { if (intro) intro.remove(); start(); return; }
     setTimeout(() => intro && intro.classList.add('done'), 1500);
     setTimeout(start, 1800);
     setTimeout(() => intro && intro.remove(), 2600);
@@ -482,4 +480,16 @@ document.addEventListener('click', e => {
     window.addEventListener('scroll', queue, { passive: true });
     window.addEventListener('resize', queue, { passive: true });
     render();
+})();
+
+/* SEE OPEN DATES button (shows once DM_BOOKING_LINK is set in booked-dates.js) */
+(function openDates() {
+    const a = document.getElementById('openDates');
+    if (a && window.DM_BOOKING_LINK) { a.href = window.DM_BOOKING_LINK; a.hidden = false; }
+})();
+
+/* BUSINESS ADDRESS (shows once set in business.js) */
+(function address() {
+    const line = document.getElementById('dmAddressLine'), span = document.getElementById('dmAddress');
+    if (line && span && window.DM_ADDRESS) { span.textContent = window.DM_ADDRESS; line.hidden = false; }
 })();
